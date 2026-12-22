@@ -1,9 +1,6 @@
 # Overheads Preview
 
-A [RuneLite](https://runelite.net/) plugin that previews the overhead protection
-prayer you're **hovering** (Protect from Melee, Missiles, or Magic) as a
-semi-transparent icon next to your player, so you can keep your eyes on
-switch-intensive encounters instead of glancing down at the prayer tab.
+Visual preview of the overhead protection prayer your mouse is hovering
 
 ![Overheads Preview demo](overheads-demo.webp)
 
@@ -34,5 +31,4 @@ switch-intensive encounters instead of glancing down at the prayer tab.
 ## Feedback
 
 Found a bug, or have an idea for how this plugin could work better? Please
-open a pull request against this repo; feedback and contributions are
-welcome.
+open a pull request; feedback and contributions are welcome.
